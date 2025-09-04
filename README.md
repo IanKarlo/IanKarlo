@@ -1,5 +1,3 @@
-<!-- Tips: personalize as you like. Comments like this won’t show on your profile. -->
-
 <h1 align="center">Hi, I’m Ian 👋</h1>
 <p align="center">
   Computer Engineering (CIn/UFPE) • Developer focused on robust, high-performance experiences
@@ -10,8 +8,6 @@
   <a href="https://github.com/IanKarlo">🐙 GitHub</a>
   <a href="mailto:iankarlotsantos@gmail.com">✉️ Email</a>
 </p>
-
----
 
 ## 🚀 What I like to build
 - Bots and services with **Python** + **MongoDB** (Musyc — Discord music bot with vector search)
