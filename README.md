@@ -43,17 +43,40 @@
 
 ## 📊 Some stats
 <a href="https://github-readme-stats.vercel.app/api?username=IanKarlo&show_icons=true">
-  <img height="152" src="https://github-readme-stats.vercel.app/api?username=IanKarlo&show_icons=true" alt="GitHub Stats">
-</a>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=IanKarlo&layout=compact">
-  <img height="152" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IanKarlo&layout=compact" alt="Top Languages">
+  <!-- Dark -->
+  <img height="152" alt="GitHub Stats (dark)"
+       src="https://github-readme-stats.vercel.app/api?username=IanKarlo&show_icons=true&theme=github_dark&hide_border=true#gh-dark-mode-only" />
+  <!-- Light -->
+  <img height="152" alt="GitHub Stats (light)"
+       src="https://github-readme-stats.vercel.app/api?username=IanKarlo&show_icons=true&theme=default&hide_border=true#gh-light-mode-only" />
 </a>
 
-<a href="https://github.com/IanKarlo/Musyc">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc" />
+<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=IanKarlo&layout=compact">
+  <!-- Dark -->
+  <img height="152" alt="Top Languages (dark)"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=IanKarlo&layout=compact&theme=github_dark&hide_border=true#gh-dark-mode-only" />
+  <!-- Light -->
+  <img height="152" alt="Top Languages (light)"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=IanKarlo&layout=compact&theme=default&hide_border=true#gh-light-mode-only" />
 </a>
+
+## 📊 See my projects
+<a href="https://github.com/IanKarlo/Musyc">
+  <!-- Dark -->
+  <img alt="Musyc repo card (dark)"
+       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=github_dark&hide_border=true#gh-dark-mode-only" />
+  <!-- Light -->
+  <img alt="Musyc repo card (light)"
+       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=default&hide_border=true#gh-light-mode-only" />
+</a>
+
 <a href="https://github.com/IanKarlo/asciifier">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier" />
+  <!-- Dark -->
+  <img alt="asciifier repo card (dark)"
+       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=github_dark&hide_border=true#gh-dark-mode-only" />
+  <!-- Light -->
+  <img alt="asciifier repo card (light)"
+       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=default&hide_border=true#gh-light-mode-only" />
 </a>
 
 ## 💬 Get in touch
