@@ -65,23 +65,27 @@
 
 ## 📊 See my projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=github_dark&hide_border=true" />
-  <source media="(prefers-color-scheme: light)"
-          srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=default&hide_border=true" />
-  <img alt="Musyc repo card"
-       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=default&hide_border=true" />
-</picture>
+<a href="https://github.com/IanKarlo/Musyc" aria-label="Open Musyc repository">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=default&hide_border=true" />
+    <img alt="Musyc repo card"
+         src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=Musyc&theme=default&hide_border=true" />
+  </picture>
+</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=github_dark&hide_border=true" />
-  <source media="(prefers-color-scheme: light)"
-          srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=default&hide_border=true" />
-  <img alt="asciifier repo card"
-       src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=default&hide_border=true" />
-</picture>
+<a href="https://github.com/IanKarlo/asciifier" aria-label="Open asciifier repository">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=default&hide_border=true" />
+    <img alt="asciifier repo card"
+         src="https://github-readme-stats.vercel.app/api/pin/?username=IanKarlo&repo=asciifier&theme=default&hide_border=true" />
+  </picture>
+</a>
 
 
 ## 💬 Get in touch
